@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Schoonheidsinstituut Maété — Sofie Michielssen | Essen</title>
+<meta name="description" content="Schoonheidsinstituut Maété in Essen. Professionele huidverzorging en gelaatsbehandelingen met Skeyndor &amp; Pronails. Sofie Michielssen — 20 jaar ervaring. Kalmthoutsesteenweg 22 — 03 666 67 11.">
+<link rel="canonical" href="https://www.schoonheidsinstituutmaete.info">
+<meta property="og:title" content="Schoonheidsinstituut Maété — Uw huid. Mijn passie.">
+<meta property="og:description" content="Professionele huidverzorging in Essen. Skeyndor &amp; Pronails. 20 jaar ervaring. Op afspraak.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://static.wixstatic.com/media/3efe18_d92d9d5c86ad450090b03a4f7ff0325c~mv2_d_7397_3725_s_4_2.jpg/v1/fill/w_940,h_550,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/D85_5369.jpg">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"BeautySalon",
+  "name":"Schoonheidsinstituut Maété",
+  "description":"Professionele huidverzorging in Essen",
+  "address":{"@type":"PostalAddress","streetAddress":"Kalmthoutsesteenweg 22","postalCode":"2910","addressLocality":"Essen","addressCountry":"BE"},
+  "telephone":"03 666 67 11",
+  "email":"sofie@schoonheidsinstituutmaete.be",
+  "openingHours":["Mo 09:00-18:00","Tu 09:00-17:00","Th 09:00-21:00","Fr 09:00-18:00","Sa 09:00-15:00"],
+  "sameAs":["https://www.facebook.com/Schoonheidsinstituut-Maété-288330441193613/","https://maps.google.com/?cid=11788687678831776503"]
+}
+</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--blush:#f5ede8;--blush2:#ede3dd;--rose:#c4827a;--rose-dk:#9e5a54;--gold:#b8904a;--ink:#1e1610;--mid:#6b5a52;--light:#a89088;--white:#ffffff;--rule:#e0d4cc;--dark-bg:#1e1610;--dark-bd:rgba(255,255,255,0.08);}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;border-radius:0;}
+html{scroll-behavior:smooth;}
+body{font-family:'DM Sans',sans-serif;background:var(--blush);color:var(--ink);overflow-x:hidden;}
+img{display:block;}
+
+@keyframes scrollLine{0%{transform:scaleY(0);opacity:0;}25%{opacity:.5;}75%{transform:scaleY(1);opacity:.5;}100%{transform:scaleY(1);opacity:0;}}
+
+.hero-reveal{opacity:0;transform:translateY(12px);transition:opacity .85s ease,transform .85s ease;}
+.hero-reveal.visible{opacity:1;transform:none;}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .68s ease,transform .68s ease;}
+.reveal.visible{opacity:1;transform:none;}
+
+.btn-rose-outline{border:1px solid var(--rose);color:var(--rose);padding:12px 28px;font-family:'DM Sans',sans-serif;font-size:.62rem;font-weight:500;text-transform:uppercase;letter-spacing:2px;text-decoration:none;display:inline-block;background:transparent;transition:background .2s,color .2s;}
+.btn-rose-outline:hover{background:var(--rose);color:#fff;}
+
+/* HEADER */
+#siteHeader{position:sticky;top:0;z-index:200;background:rgba(245,237,232,.95);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--rule);height:64px;transition:box-shadow .3s;}
+.header-inner{max-width:1200px;margin:0 auto;padding:0 36px;display:flex;justify-content:space-between;align-items:center;height:100%;}
+.header-brand{text-decoration:none;display:flex;flex-direction:column;gap:2px;flex-shrink:0;}
+.header-brand-name{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:1.5rem;color:var(--ink);letter-spacing:1px;line-height:1;}
+.header-brand-sub{font-family:'DM Sans',sans-serif;font-weight:300;font-size:.58rem;text-transform:uppercase;letter-spacing:3px;color:var(--light);line-height:1;}
+.header-nav{display:flex;gap:28px;align-items:center;}
+.header-nav a{font-family:'DM Sans',sans-serif;font-weight:400;font-size:.60rem;text-transform:uppercase;letter-spacing:2.5px;color:var(--mid);text-decoration:none;transition:color .2s;}
+.header-nav a:hover{color:var(--ink);}
+.header-right{display:flex;align-items:center;gap:16px;flex-shrink:0;}
+.header-phone{font-family:'DM Sans',sans-serif;font-weight:400;font-size:.82rem;color:var(--mid);text-decoration:none;}
+.header-cta{background:var(--rose);color:#fff;border:none;padding:10px 22px;font-family:'DM Sans',sans-serif;font-weight:500;font-size:.60rem;text-transform:uppercase;letter-spacing:2px;text-decoration:none;display:inline-block;cursor:pointer;transition:background .2s;}
+.header-cta:hover{background:var(--rose-dk);}
+#hamburgerBtn{display:none;background:none;border:none;cursor:pointer;color:var(--ink);font-size:22px;padding:4px;line-height:1;}
+
+/* MOBILE OVERLAY */
+#mobileOverlay{position:fixed;inset:0;background:var(--blush);z-index:500;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:32px;opacity:0;pointer-events:none;transition:opacity .3s;}
+#mobileOverlay.open{opacity:1;pointer-events:all;}
+.overlay-link{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:2rem;color:var(--ink);text-decoration:none;transition:color .2s;}
+.overlay-link:hover{color:var(--rose);}
+#closeOverlay{position:absolute;top:24px;right:28px;background:none;border:none;cursor:pointer;color:var(--ink);font-size:1.4rem;padding:4px;line-height:1;}
+
+/* HERO */
+#hero{height:100svh;min-height:620px;position:relative;overflow:hidden;display:flex;align-items:stretch;}
+.hero-left{width:52%;background:var(--blush);display:flex;flex-direction:column;justify-content:center;padding:0 56px 64px 40px;position:relative;z-index:2;}
+.hero-eyebrow{font-family:'DM Sans',sans-serif;font-weight:400;font-size:.58rem;text-transform:uppercase;letter-spacing:4px;color:var(--gold);margin-bottom:18px;}
+.hero-title{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(2.6rem,5vw,4.8rem);color:var(--ink);line-height:.95;letter-spacing:-1px;}
+.hero-title-italic{font-style:italic;display:block;}
+.hero-rule{display:block;width:40px;height:1px;background:var(--rule);margin:24px 0;flex-shrink:0;}
+.hero-text{font-family:'DM Sans',sans-serif;font-weight:300;font-size:1rem;color:var(--mid);line-height:1.85;max-width:400px;margin-bottom:36px;}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;}
+.btn-hero-primary{background:var(--rose);color:#fff;border:none;padding:14px 30px;font-family:'DM Sans',sans-serif;font-weight:500;font-size:.65rem;text-transform:uppercase;letter-spacing:2px;text-decoration:none;display:inline-block;cursor:pointer;transition:background .2s;}
+.btn-hero-primary:hover{background:var(--rose-dk);}
+.btn-hero-secondary{background:transparent;color:var(--mid);border:1px solid var(--rule);padding:14px 30px;font-family:'DM Sans',sans-serif;font-weight:500;font-size:.65rem;text-transform:uppercase;letter-spacing:2px;text-decoration:none;display:inline-block;transition:border-color .2s,color .2s;}
+.btn-hero-secondary:hover{border-color:var(--ink);color:var(--ink);}
+.hero-pillars{display:flex;gap:28px;flex-wrap:wrap;margin-top:40px;}
+.hero-pillar{display:flex;flex-direction:column;gap:3px;}
+.pillar-label{font-family:'DM Sans',sans-serif;font-weight:300;font-size:.70rem;text-transform:uppercase;letter-spacing:2px;color:var(--light);}
+.pillar-value{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:1rem;color:var(--ink);}
+.hero-right{width:48%;position:relative;overflow:hidden;}
+.hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;}
+.hero-col-rule{position:absolute;left:0;top:8%;height:84%;width:1px;background:var(--rule);z-index:3;}
+.hero-scroll{position:absolute;bottom:32px;right:36px;display:flex;flex-direction:column;align-items:center;gap:8px;z-index:4;}
+.hero-scroll-text{font-family:'Cormorant Garamond',serif;font-weight:300;font-style:italic;font-size:.72rem;color:var(--light);}
+.hero-scroll-line{width:1px;height:40px;background:var(--rose);opacity:.5;transform-origin:top;animation:scrollLine 1.9s ease-in-out infinite;}
+
+/* ANNOUNCE */
+#announce{background:var(--dark-bg);padding:56px 0;}
+.announce-inner{max-width:800px;margin:0 auto;padding:0 36px;display:flex;align-items:center;gap:40px;}
+.announce-photo{width:120px;height:80px;object-fit:cover;flex-shrink:0;}
+.announce-eyebrow{font-family:'DM Sans',sans-serif;font-weight:400;font-size:.58rem;text-transform:uppercase;letter-spacing:3px;color:var(--gold);margin-bottom:10px;}
+.announce-title{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(1.4rem,2.5vw,2rem);color:#fff;margin-bottom:12px;}
+.announce-body{font-family:'DM Sans',sans-serif;font-weight:300;font-size:.92rem;color:rgba(255,255,255,.65);line-height:1.8;margin-bottom:20px;}
+.newsletter-form-row{display:flex;}
+.newsletter-input{flex:1;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.20);border-right:0;color:#fff;font-family:'DM Sans',sans-serif;font-size:.88rem;padding:11px 16px;outline:none;transition:border-color .2s;min-width:0;}
+.newsletter-input::placeholder{color:rgba(255,255,255,.40);}
+.newsletter-input:focus{border-color:var(--rose);}
+.newsletter-btn{background:var(--rose);color:#fff;border:none;padding:11px 20px;font-family:'DM Sans',sans-serif;font-weight:500;font-size:.65rem;text-transform:uppercase;letter-spacing:2px;cursor:pointer;white-space:nowrap;transition:background .2s;flex-shrink:0;}
+.newsletter-btn:hover{background:var(--rose-dk);}
+
+/* OVER */
+#over{background:var(--blush);padding:96px 0;}
+.over-inner{max-width:1100px;margin:0 auto;padding:0 36px;display:grid;grid-template-columns:45% 55%;gap:72px;align-items:center;}
+.over-photo{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;}
+.section-eyebrow{font-family:'DM Sans',sans-serif;font-weight:400;font-size:.58rem;text-transform:uppercase;letter-spacing:3px;color:var(--gold);margin-bottom:12px;}
+.section-rule{display:block;width:28px;height:1px;background:var(--rule);margin:12px 0 24px;}
+.section-rule-center{display:block;width:28px;height:1px;background:var(--rule);margin:18px auto 0;}
+.over-title{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(1.6rem,3vw,2.4rem);color:var(--ink);line-height:1.1;margin-bottom:24px;}
+.over-title em{font-style:italic;display:block;}
+.over-text{font-family:'DM Sans',sans-serif;font-weight:300;font-size:1rem;color:var(--mid);line-height:1.9;margin-bottom:20px;}
+.over-divider{display:block;width:100%;height:1px;background:var(--rule);margin:20px 0;}
+.over-values{font-family:'DM Sans',sans-serif;font-weight:300;font-size:.90rem;color:var(--mid);line-height:1.9;}
+.over-sign{display:block;font-family:'DM Sans',sans-serif;font-weight:300;font-style:italic;font-size:.88rem;color:var(--light);margin-top:28px;}
+.over-cta{margin-top:24px;}
+
+/* BEHANDELINGEN */
+#behandelingen{background:var(--white);padding:96px 0;}
+.behandelingen-header{text-align:center;max-width:560px;margin:0 auto 64px;padding:0 36px;}
+.behandelingen-title{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(1.8rem,3.5vw,2.8rem);color:var(--ink);text-align:center;line-height:1.05;}
+.behandelingen-title em{font-style:italic;display:block;}
+.tabs-wrapper{max-width:1100px;margin:0 auto;padding:0 36px;}
+.tabs-nav{display:flex;border-bottom:1px solid var(--rule);margin-bottom:48px;overflow-x:auto;}
+.tab-btn{font-family:'DM Sans',sans-serif;font-weight:400;font-size:.62rem;text-transform:uppercase;letter-spacing:2px;padding:14px 28px;background:transparent;border:none;border-bottom:2px solid transparent;color:var(--light);cursor:pointer;transition:color .2s,border-color .2s;margin-bottom:-1px;white-space:nowrap;flex-shrink:0;}
+.tab-btn.active{color:var(--rose);border-bottom-color:var(--rose);}
+.tab-panel{display:none;}
+.tab-panel.active{display:block;}
+.tab1-grid{display:grid;grid-template-columns:40% 60%;gap:56px;align-items:start;}
+.tab1-photo{width:100%;aspect-ratio:4/3;object-fit:cover;margin-bottom:20px;}
+.tab1-intro-title{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:1.2rem;color:var(--ink);line-height:1.6;margin-bottom:16px;}
+.tab1-intro-desc{font-family:'DM Sans',sans-serif;font-weight:300;font-size:.85rem;color:var(--mid);line-height:1.8;}
+.treatment-row{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--rule);padding:16px 0;}
+.treatment-info{flex:1;}
+.treatment-name{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:1rem;color:var(--ink);}
+.treatment-desc{display:block;font-family:'DM Sans',sans-serif;font-weight:300;font-style:italic;font-size:.82rem;color:var(--mid);margin-top:4px;line-height:1.6;}
+.treatment-price{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:1.1rem;color:var(--rose);white-space:nowrap;margin-left:16px;flex-shrink:0;}
+.treatment-price-na{font-family:'Cormorant Garamond',serif;font-weight:400;font-style:italic;font-size:.95rem;color:var(--light);white-space:nowrap;margin-left:16px;flex-shrink:0;}
+.honest-msg{font-family:'DM Sans',sans-serif;font-weight:300;font-style:italic;font-size:.85rem;color:var(--mid);padding:8px 0;}
+.behandelingen-cta{text-align:center;margin-top:48px;}
+.behandelingen-cta-note{font-family:'DM Sans',sans-serif;font-weight:300;font-style:italic;font-size:.88rem;color:var(--light);margin-bottom:16px;}
+
+/* MERKEN */
+#merken{background:var(--blush2);padding:80px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);}
+.merken-inner{max-width:900px;margin:0 auto;padding:0 36px;}
+.merken-eyebrow{font-family:'DM Sans',sans-serif;font-weight:400;font-size:.58rem;text-transform:uppercase;letter-spacing:3px;color:var(--gold);text-align:center;margin-bottom:12px;}
+.merken-title{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:1.4rem;color:var(--ink);text-align:center;margin-bottom:8px;}
+.merken-brands{display:flex;gap:48px;align-items:stretch;margin-top:48px;}
+.merken-brand{flex:1;}
+.brand-photo{height:80px;width:auto;max-width:100%;object-fit:contain;margin:0 auto 20px;}
+.brand-name{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:1.1rem;color:var(--ink);text-align:center;margin-bottom:12px;}
+.brand-text{font-family:'DM Sans',sans-serif;font-weight:300;font-size:.88rem;color:var(--mid);text-align:center;line-height:1.8;max-width:380px;margin:0 auto;}
+.merken-divider{width:1px;background:var(--rule);flex-shrink:0;}
+
+/* ARRANGEMENTEN */
+#arrangementen{background:var(--white);padding:96px 0;}
+.arrangementen-header{text-align:center;max-width:520px;margin:0 auto 56px;padding:0 36px;}
+.arr-title{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(1.8rem,3.5vw,2.6rem);color:var(--ink);text-align:center;line-height:1.1;}
+.arr-title em{font-style:italic;display:block;}
+.arr-cards{max-width:900px;margin:0 auto;padding:0 36px;display:grid;grid-template-columns:1fr 1fr;gap:3px;}
+.arr-card{padding:40px 36px;}
+.arr-card-1{background:var(--blush);}
+.arr-card-2{background:var(--blush2);}
+.arr-mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:2px;margin-bottom:24px;}
+.arr-photo{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;}
+.arr-card-title{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:1.3rem;color:var(--ink);margin-bottom:8px;}
+.arr-card-label{display:block;font-family:'DM Sans',sans-serif;font-weight:400;font-size:.55rem;text-transform:uppercase;letter-spacing:2px;color:var(--gold);margin-bottom:16px;}
+.arr-card-text{font-family:'DM Sans',sans-serif;font-weight:300;font-size:.88rem;color:var(--mid);line-height:1.8;}
+.arr-card-divider{display:block;width:100%;height:1px;background:var(--rule);margin:20px 0;}
+.arr-price-row{display:flex;justify-content:space-between;align-items:baseline;}
+.arr-price-old{font-family:'Cormorant Garamond',serif;font-weight:300;font-style:italic;font-size:.85rem;color:var(--mid);}
+.arr-price{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:1.4rem;color:var(--rose);}
+.arr-note{font-family:'DM Sans',sans-serif;font-weight:300;font-style:italic;font-size:.88rem;color:var(--light);text-align:center;margin:40px auto 0;max-width:900px;padding:0 36px;}
+
+/* CADEAUBON */
+#cadeaubon{background:var(--rose);padding:72px 0;}
+.cadeaubon-inner{max-width:680px;margin:0 auto;padding:0 36px;text-align:center;}
+.cadeaubon-eyebrow{font-family:'DM Sans',sans-serif;font-weight:400;font-size:.58rem;text-transform:uppercase;letter-spacing:3px;color:rgba(255,255,255,.70);margin-bottom:14px;}
+.cadeaubon-title{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(1.8rem,3.5vw,2.6rem);color:#fff;line-height:1.1;margin-bottom:16px;}
+.cadeaubon-title em{font-style:italic;display:block;}
+.cadeaubon-text{font-family:'DM Sans',sans-serif;font-weight:300;font-size:.92rem;color:rgba(255,255,255,.80);line-height:1.8;margin-bottom:28px;}
+.btn-cadeaubon{border:1px solid rgba(255,255,255,.70);color:#fff;padding:14px 36px;font-family:'DM Sans',sans-serif;font-weight:500;font-size:.65rem;text-transform:uppercase;letter-spacing:2px;text-decoration:none;display:inline-block;transition:background .2s;}
+.btn-cadeaubon:hover{background:rgba(255,255,255,.12);}
+.cadeaubon-phone{display:block;font-family:'DM Sans',sans-serif;font-weight:300;font-size:.80rem;color:rgba(255,255,255,.60);margin-top:16px;}
+
+/* UREN */
+#uren{background:var(--dark-bg);padding:80px 0;}
+.uren-inner{max-width:900px;margin:0 auto;padding:0 36px;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;}
+.uren-eyebrow{font-family:'DM Sans',sans-serif;font-weight:400;font-size:.58rem;text-transform:uppercase;letter-spacing:3px;color:var(--gold);margin-bottom:14px;}
+.uren-rule{display:block;width:28px;height:1px;background:var(--dark-bd);margin:14px 0 28px;}
+.hours-row{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--dark-bd);padding:12px 0;}
+.day-lbl{font-family:'DM Sans',sans-serif;font-weight:400;font-size:.60rem;text-transform:uppercase;letter-spacing:2px;color:rgba(255,255,255,.45);}
+.hours-val{font-family:'DM Sans',sans-serif;font-weight:300;font-size:.90rem;color:rgba(255,255,255,.78);}
+.hours-val.closed{color:rgba(255,255,255,.25);}
+.uren-statement{font-family:'Cormorant Garamond',serif;font-weight:300;font-style:italic;font-size:clamp(1.4rem,2.5vw,2rem);color:#fff;line-height:1.4;margin-bottom:24px;}
+.uren-note{font-family:'DM Sans',sans-serif;font-weight:300;font-size:.88rem;color:rgba(255,255,255,.60);line-height:1.8;margin-bottom:28px;}
+.btn-uren{background:var(--rose);color:#fff;border:none;padding:14px 30px;font-family:'DM Sans',sans-serif;font-weight:500;font-size:.65rem;text-transform:uppercase;letter-spacing:2px;text-decoration:none;display:inline-block;transition:background .2s;}
+.btn-uren:hover{background:var(--rose-dk);}
+.uren-phone{display:block;font-family:'DM Sans',sans-serif;font-weight:300;font-size:.82rem;color:rgba(255,255,255,.45);margin-top:14px;}
+
+/* CONTACT */
+#contact{background:var(--blush);padding:96px 0;border-top:1px solid var(--rule);}
+.contact-inner{max-width:1000px;margin:0 auto;padding:0 36px;display:grid;grid-template-columns:1fr 1fr;gap:56px;}
+.contact-eyebrow{font-family:'DM Sans',sans-serif;font-weight:400;font-size:.58rem;text-transform:uppercase;letter-spacing:3px;color:var(--gold);margin-bottom:14px;}
+.contact-rule{display:block;width:28px;height:1px;background:var(--rule);margin:14px 0 24px;}
+.contact-name{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:1.8rem;color:var(--ink);margin-bottom:24px;}
+.contact-owner{font-family:'DM Sans',sans-serif;font-weight:300;font-size:.92rem;color:var(--mid);line-height:2;}
+.contact-info-rows{display:flex;flex-direction:column;gap:12px;margin-top:16px;}
+.contact-info-row{display:flex;gap:12px;align-items:baseline;}
+.contact-info-label{font-family:'DM Sans',sans-serif;font-weight:400;font-size:.56rem;text-transform:uppercase;letter-spacing:2px;color:var(--gold);opacity:.70;width:72px;flex-shrink:0;}
+.contact-info-val{font-family:'DM Sans',sans-serif;font-weight:300;font-size:.88rem;color:var(--ink);text-decoration:none;transition:color .2s;}
+a.contact-info-val:hover{color:var(--rose);}
+.contact-social{display:flex;gap:14px;align-items:center;margin-top:20px;}
+.contact-social a{font-family:'DM Sans',sans-serif;font-weight:300;font-size:.82rem;color:var(--mid);text-decoration:none;transition:color .2s;}
+.contact-social a:hover{color:var(--rose);}
+.contact-social-sep{color:var(--light);}
+.contact-map{width:100%;height:220px;display:block;border:1px solid var(--rule);margin-top:24px;}
+.form-eyebrow{display:block;font-family:'DM Sans',sans-serif;font-weight:400;font-size:.58rem;text-transform:uppercase;letter-spacing:3px;color:var(--gold);margin-bottom:24px;}
+.form-field{margin-bottom:22px;}
+.form-label{display:block;font-family:'DM Sans',sans-serif;font-weight:400;font-size:.56rem;text-transform:uppercase;letter-spacing:2px;color:var(--gold);opacity:.70;margin-bottom:4px;}
+.form-input,.form-textarea{width:100%;background:transparent;border:0;border-bottom:1px solid var(--rule);color:var(--ink);font-family:'DM Sans',sans-serif;font-size:.95rem;font-weight:300;padding:12px 0;outline:none;transition:border-color .2s;}
+.form-input::placeholder,.form-textarea::placeholder{color:var(--light);}
+.form-input:focus,.form-textarea:focus{border-bottom-color:var(--rose);}
+.form-textarea{resize:vertical;}
+.btn-submit{background:var(--rose);color:#fff;border:none;width:100%;padding:14px;font-family:'DM Sans',sans-serif;font-weight:500;font-size:.65rem;text-transform:uppercase;letter-spacing:2px;cursor:pointer;transition:background .2s;}
+.btn-submit:hover{background:var(--rose-dk);}
+.btn-submit:disabled{opacity:.7;cursor:not-allowed;}
+
+/* FOOTER */
+footer{background:var(--dark-bg);border-top:1px solid var(--dark-bd);padding:40px 0;}
+.footer-inner{max-width:1200px;margin:0 auto;padding:0 36px;display:flex;justify-content:space-between;align-items:center;}
+.footer-brand-name{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:1.3rem;color:rgba(255,255,255,.80);}
+.footer-brand-sub{display:block;font-family:'DM Sans',sans-serif;font-weight:300;font-size:.60rem;text-transform:uppercase;letter-spacing:3px;color:rgba(255,255,255,.35);margin-top:2px;}
+.footer-address{font-family:'DM Sans',sans-serif;font-weight:300;font-style:italic;font-size:.80rem;color:rgba(255,255,255,.32);}
+.footer-copy{font-family:'DM Sans',sans-serif;font-weight:300;font-size:.70rem;color:rgba(255,255,255,.26);text-align:right;}
+
+/* MOBILE STICKY */
+.mobile-sticky{display:none;position:fixed;bottom:0;left:0;right:0;z-index:300;grid-template-columns:1fr 1fr;height:54px;}
+.mobile-sticky-phone{background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;text-decoration:none;font-family:'DM Sans',sans-serif;font-weight:500;font-size:.65rem;text-transform:uppercase;letter-spacing:1.5px;}
+.mobile-sticky-appt{background:var(--rose);color:#fff;display:flex;align-items:center;justify-content:center;text-decoration:none;font-family:'DM Sans',sans-serif;font-weight:500;font-size:.65rem;text-transform:uppercase;letter-spacing:1.5px;border-left:1px solid rgba(255,255,255,.15);}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  body{padding-bottom:54px;}
+  .header-inner{padding:0 20px;}
+  .header-nav,.header-phone,.header-cta{display:none;}
+  #hamburgerBtn{display:block;}
+  #hero{flex-direction:column;height:auto;min-height:auto;}
+  .hero-left{width:100%;padding:36px 24px 100px;order:2;}
+  .hero-right{width:100%;height:50vh;order:1;position:relative;}
+  .hero-photo{position:absolute;inset:0;}
+  .hero-col-rule,.hero-scroll{display:none;}
+  .hero-pillars{gap:20px;}
+  .announce-inner{flex-direction:column;text-align:center;}
+  .announce-photo{width:100%;height:180px;margin-bottom:20px;flex-shrink:unset;}
+  .newsletter-form-row{flex-direction:column;}
+  .newsletter-btn{width:100%;}
+  .over-inner{grid-template-columns:1fr;gap:36px;}
+  .tab1-grid{grid-template-columns:1fr;gap:32px;}
+  .merken-brands{flex-direction:column;gap:32px;}
+  .merken-divider{display:none;}
+  .arr-cards{grid-template-columns:1fr;}
+  .arr-card{padding:32px 24px;}
+  .uren-inner{grid-template-columns:1fr;gap:40px;}
+  .contact-inner{grid-template-columns:1fr;gap:40px;}
+  .footer-inner{flex-direction:column;text-align:center;gap:12px;}
+  .footer-copy{text-align:center;}
+  .mobile-sticky{display:grid;}
+}
+</style>
+</head>
+<body>
+
+<!-- MOBILE OVERLAY -->
+<div id="mobileOverlay">
+  <button id="closeOverlay" aria-label="Sluiten"><i class="fa-solid fa-xmark"></i></button>
+  <a href="#behandelingen" class="overlay-link">Behandelingen</a>
+  <a href="#arrangementen" class="overlay-link">Arrangementen</a>
+  <a href="#over" class="overlay-link">Over</a>
+  <a href="#contact" class="overlay-link">Contact</a>
+  <a href="#uren" class="overlay-link">Uren</a>
+  <a href="https://salonkee.be/salon/schoonheidsinstituut-maete?lang=nl" target="_blank" rel="noopener"
+    style="background:var(--rose);color:#fff;padding:14px 36px;font-family:'DM Sans',sans-serif;font-size:.70rem;font-weight:500;text-transform:uppercase;letter-spacing:2px;text-decoration:none;">
+    MAAK EEN AFSPRAAK
+  </a>
+</div>
+
+<!-- HEADER -->
+<header id="siteHeader">
+  <div class="header-inner">
+    <a href="#hero" class="header-brand">
+      <span class="header-brand-name">Maété</span>
+      <span class="header-brand-sub">Schoonheidsinstituut</span>
+    </a>
+    <nav class="header-nav">
+      <a href="#behandelingen">Behandelingen</a>
+      <a href="#arrangementen">Arrangementen</a>
+      <a href="#over">Over</a>
+      <a href="#contact">Contact</a>
+      <a href="#uren">Uren</a>
+    </nav>
+    <div class="header-right">
+      <a href="tel:036666711" class="header-phone">03 666 67 11</a>
+      <a href="https://salonkee.be/salon/schoonheidsinstituut-maete?lang=nl" target="_blank" rel="noopener" class="header-cta">AFSPRAAK</a>
+    </div>
+    <button id="hamburgerBtn" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-left hero-reveal">
+    <p class="hero-eyebrow">ESSEN &middot; PROFESSIONELE HUIDVERZORGING &middot; 20+ JAAR ERVARING</p>
+    <h1 class="hero-title">Uw huid.<span class="hero-title-italic">Mijn passie.</span></h1>
+    <span class="hero-rule"></span>
+    <p class="hero-text">Reeds meer dan 20 jaar ben ik, Sofie Michielssen, zaakvoerster van Schoonheidsinstituut Maété. Bij Maété bent u steeds welkom om te genieten van één van onze ontspannende behandelingen na afspraak.</p>
+    <div class="hero-btns">
+      <a href="https://salonkee.be/salon/schoonheidsinstituut-maete?lang=nl" target="_blank" rel="noopener" class="btn-hero-primary">MAAK EEN AFSPRAAK</a>
+      <a href="#behandelingen" class="btn-hero-secondary">BEKIJK BEHANDELINGEN</a>
+    </div>
+    <div class="hero-pillars">
+      <div class="hero-pillar"><span class="pillar-label">20+ JAAR</span><span class="pillar-value">Ervaring</span></div>
+      <div class="hero-pillar"><span class="pillar-label">OP AFSPRAAK</span><span class="pillar-value">Persoonlijk</span></div>
+      <div class="hero-pillar"><span class="pillar-label">SKEYNDOR</span><span class="pillar-value">&amp; Pronails</span></div>
+      <div class="hero-pillar"><span class="pillar-label">ESSEN</span><span class="pillar-value">Kalmthoutsesteenweg 22</span></div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <span class="hero-col-rule"></span>
+    <img src="https://static.wixstatic.com/media/3efe18_d92d9d5c86ad450090b03a4f7ff0325c~mv2_d_7397_3725_s_4_2.jpg/v1/fill/w_940,h_550,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/D85_5369.jpg" alt="Schoonheidsinstituut Maété" class="hero-photo" onerror="this.parentElement.style.display='none'">
+    <div class="hero-scroll" aria-hidden="true">
+      <span class="hero-scroll-text">Scroll</span>
+      <span class="hero-scroll-line"></span>
+    </div>
+  </div>
+</section>
+
+<!-- ANNOUNCEMENT -->
+<section id="announce">
+  <div class="announce-inner reveal">
+    <img src="https://static.wixstatic.com/media/3efe18_520c3cc7d54e44deb32e873ac3261c12~mv2.jpg/v1/fill/w_134,h_89,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/IMG-20190517-WA0004.jpg" alt="Skeyndor bij Maété" class="announce-photo" onerror="this.parentElement.style.display='none'">
+    <div>
+      <p class="announce-eyebrow">BINNENKORT</p>
+      <h2 class="announce-title">Er komt iets nieuws aan...</h2>
+      <p class="announce-body">Al 20 jaar ben ik gepassioneerd bezig met huidverbetering &ndash; en binnenkort til ik mijn behandelingen naar een nóg hoger niveau. Een revolutionair nieuw toestel van Skeyndor komt eraan&hellip; Denk: geavanceerde technologie, zichtbaar resultaat, pure verwennerij.</p>
+      <form name="nieuwsbrief" netlify netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="nieuwsbrief">
+        <p style="display:none"><input name="bot-field"></p>
+        <div class="newsletter-form-row">
+          <input type="email" name="email" placeholder="Uw e-mailadres" required class="newsletter-input">
+          <button type="submit" class="newsletter-btn">HOUD ME OP DE HOOGTE</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- OVER SOFIE -->
+<section id="over">
+  <div class="over-inner reveal">
+    <div>
+      <img src="https://static.wixstatic.com/media/3efe18_558d2844f7df499d89c848686e4a7b62~mv2_d_7777_4829_s_4_2.jpg/v1/fill/w_940,h_440,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/D85_5578.jpg" alt="Sofie Michielssen — Maété salon" class="over-photo" onerror="this.parentElement.style.display='none'">
+    </div>
+    <div>
+      <p class="section-eyebrow">OVER SOFIE</p>
+      <span class="section-rule"></span>
+      <h2 class="over-title">Reeds meer dan 20 jaar<em>gepassioneerd bezig met uw huid.</em></h2>
+      <p class="over-text">Wat ik belangrijk vind, is kwaliteit en persoonlijke aandacht. Daarom wordt er gewerkt met de topmerken Skeyndor &amp; Pronails.</p>
+      <span class="over-divider"></span>
+      <p class="over-values">Wetenschap &middot; Innovatie &middot; Resultaat &middot; Vertrouwen &middot; Respect voor huid en milieu</p>
+      <span class="over-sign">Ik hoop u graag te zien in mijn salon!</span>
+      <div class="over-cta">
+        <a href="https://salonkee.be/salon/schoonheidsinstituut-maete?lang=nl" target="_blank" rel="noopener" class="btn-rose-outline">MAAK EEN AFSPRAAK</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BEHANDELINGEN -->
+<section id="behandelingen">
+  <div class="behandelingen-header">
+    <p class="section-eyebrow">ONZE VERZORGINGEN</p>
+    <h2 class="behandelingen-title">Skeyndor heeft voor elke huid<em>een passende behandeling.</em></h2>
+    <span class="section-rule-center"></span>
+  </div>
+  <div class="tabs-wrapper">
+    <div class="tabs-nav" role="tablist">
+      <button class="tab-btn active" role="tab" aria-selected="true" data-tab="1">GELAATSVERZORGING</button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="2">HANDVERZORGING</button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="3">VOETVERZORGING</button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="4">NAGELS</button>
+    </div>
+
+    <div id="panel-1" class="tab-panel active" role="tabpanel">
+      <div class="tab1-grid">
+        <div>
+          <img src="https://static.wixstatic.com/media/3efe18_a86237af7b3b48249124ba7800ee4410~mv2.jpg/v1/fill/w_940,h_520,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG-20190517-WA0009.jpg" alt="Gelaatsbehandeling Maété" class="tab1-photo" onerror="this.parentElement.style.display='none'">
+          <p class="tab1-intro-title">Skeyndor heeft voor elke huid een passende behandeling, die gericht is op het verbeteren en perfectioneren van de huid.</p>
+          <p class="tab1-intro-desc">De behandeling omvat: Reiniging &middot; Epilatie wenkbrauwen &middot; Peeling &middot; Verwijderen onzuiverheden &middot; Inmasseren werkstoffen &middot; Masker &middot; Dag- en nachtverzorging</p>
+        </div>
+        <div>
+          <div class="treatment-row"><div class="treatment-info"><span class="treatment-name">Aquatherm</span><span class="treatment-desc">Verzorging voor de (over)gevoelige huid op basis van thermaal bronwater die de weerstand van de huid vergroot.</span></div><span class="treatment-price">€85</span></div>
+          <div class="treatment-row"><div class="treatment-info"><span class="treatment-name">Power Hyaluronic</span><span class="treatment-desc">Diepwerkende vochtregulatie en beperking van waterverlies. Hoofdingrediënt: hyaluronzuur. Geschikt voor ieder huidtype.</span></div><span class="treatment-price">€85</span></div>
+          <div class="treatment-row"><div class="treatment-info"><span class="treatment-name">Power C+</span><span class="treatment-desc">Nieuwe generatie vitamine C met granaatappelextract voor een stralende huid. Helderder en egaler huidteint.</span></div><span class="treatment-price">€85</span></div>
+          <div class="treatment-row"><div class="treatment-info"><span class="treatment-name">Power Retinol</span><span class="treatment-desc">Voor iedereen die huidveroudering wil bestrijden. Kleine littekens en huidvlekjes worden minder zichtbaar.</span></div><span class="treatment-price">€85</span></div>
+          <div class="treatment-row"><div class="treatment-info"><span class="treatment-name">Eternal</span><span class="treatment-desc">Intensief herstellende anti-aging behandeling. Plantaardige elixers voeden en revitaliseren de huid, stimuleren celvernieuwing en aanmaak van collageen.</span></div><span class="treatment-price">€110</span></div>
+          <div class="treatment-row"><div class="treatment-info"><span class="treatment-name">Corrective</span><span class="treatment-desc">Micro-spieraanspanningen worden verminderd. Intensief gladstrijkend effect, rimpels verminderen geleidelijk.</span></div><span class="treatment-price">€110</span></div>
+          <div class="treatment-row"><div class="treatment-info"><span class="treatment-name">Probiome Peel</span><span class="treatment-desc">De eerste peeling die de regeneratie van de huid versnelt en het microbioom herstelt. Inclusief thuisverzorgingsproducten.</span></div><span class="treatment-price">€110</span></div>
+          <div class="treatment-row"><div class="treatment-info"><span class="treatment-name">Oogverzorging <span style="font-family:'DM Sans',sans-serif;font-weight:300;font-style:italic;font-size:.88rem;">(bij gelaatsverzorging)</span></span><span class="treatment-desc">Aanvullende oogverzorging tijdens uw gelaatsbehandeling.</span></div><span class="treatment-price">€19</span></div>
+          <div class="treatment-row"><div class="treatment-info"><span class="treatment-name">Mini behandeling</span><span class="treatment-desc">Korte verzorging met nadruk op grondig reinigen. Epilatie wenkbrauwen en massage niet inbegrepen. Ideaal voor jongeren.</span></div><span class="treatment-price">€45</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="panel-2" class="tab-panel" role="tabpanel">
+      <div class="treatment-row"><div class="treatment-info"><span class="treatment-name">Manicure</span><span class="treatment-desc">Verzorging van de nagels, nagelriemen, gevolgd door een basislak.</span></div><span class="treatment-price">€33</span></div>
+      <div class="treatment-row"><div class="treatment-info"><span class="treatment-name">Spa-manicure</span><span class="treatment-desc">Manicure + peeling handen, voedend masker, inmasseren verzorgende crème.</span></div><span class="treatment-price">€50</span></div>
+      <div class="treatment-row"><div class="treatment-info"><span class="treatment-name">Lakken bij manicure</span><span class="treatment-desc">Effen kleur.</span></div><span class="treatment-price">€5</span></div>
+      <div class="treatment-row"><div class="treatment-info"><span class="treatment-name">Sopolish</span><span class="treatment-desc">Semi-permanente nagellak.</span></div><span class="treatment-price-na">Prijs op aanvraag</span></div>
+    </div>
+
+    <div id="panel-3" class="tab-panel" role="tabpanel">
+      <p class="honest-msg">Behandelingen voor voeten en nagels.</p>
+      <p class="honest-msg">Prijzen op aanvraag &mdash; bel 03 666 67 11</p>
+    </div>
+
+    <div id="panel-4" class="tab-panel" role="tabpanel">
+      <p class="honest-msg">Nail art en nagelverlenging met Pronails producten.</p>
+      <p class="honest-msg">Prijzen op aanvraag &mdash; bel 03 666 67 11</p>
+    </div>
+  </div>
+  <div class="behandelingen-cta">
+    <p class="behandelingen-cta-note">Alle behandelingen op afspraak.</p>
+    <a href="https://salonkee.be/salon/schoonheidsinstituut-maete?lang=nl" target="_blank" rel="noopener" class="btn-rose-outline">ONLINE AFSPRAAK MAKEN</a>
+  </div>
+</section>
+
+<!-- MERKEN -->
+<section id="merken">
+  <div class="merken-inner">
+    <p class="merken-eyebrow">MERKPRODUCTEN</p>
+    <p class="merken-title">Met wie wij samenwerken</p>
+    <span class="section-rule-center"></span>
+    <div class="merken-brands reveal">
+      <div class="merken-brand">
+        <img src="https://static.wixstatic.com/media/3efe18_2db8afb916514ac9ad2d379502598d3a~mv2.jpg/v1/fill/w_220,h_113,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG-20190517-WA0001.jpg" alt="Skeyndor" class="brand-photo" onerror="this.parentElement.style.display='none'">
+        <p class="brand-name">Skeyndor</p>
+        <p class="brand-text">Skeyndor, wat betekent 'Goud voor uw huid', is het dynamische huidverzorgingsmerk uit Barcelona. In Spanje is Skeyndor de nummer 1 op gebied van professionele huidverzorging, met een uitgebreid scala aan producten en effectieve behandelingen. Dit alles onder het motto 'kwaliteit maakt verschil'.</p>
+      </div>
+      <span class="merken-divider"></span>
+      <div class="merken-brand">
+        <img src="https://static.wixstatic.com/media/3efe18_f9701195a4c24a11bc7088d97ea2710c~mv2_d_8236_4476_s_4_2.jpg/v1/fill/w_220,h_120,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/D85_5386.jpg" alt="Pronails" class="brand-photo" onerror="this.parentElement.style.display='none'">
+        <p class="brand-name">Pronails</p>
+        <p class="brand-text">Pronails staat steeds garant voor professionele salonkwaliteit, zowel voor hand-, nagel- en voetverzorging.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ARRANGEMENTEN -->
+<section id="arrangementen">
+  <div class="arrangementen-header">
+    <p class="section-eyebrow">ARRANGEMENTEN</p>
+    <h2 class="arr-title">Speciale momenten,<em>bijzondere verzorging.</em></h2>
+    <span class="section-rule-center"></span>
+  </div>
+  <div class="arr-cards reveal">
+    <div class="arr-card arr-card-1">
+      <div class="arr-mini-grid">
+        <img src="https://static.wixstatic.com/media/4ffdb6_e671fe22cf2c44aca9ca92876b42987f~mv2.jpg/v1/fill/w_296,h_296,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/20200327_102838.jpg" alt="Stay at home arrangement" class="arr-photo" onerror="this.parentElement.style.display='none'">
+        <img src="https://static.wixstatic.com/media/4ffdb6_cdb9fcbb4dc94551b185dc5514f3dcdd~mv2.jpg/v1/fill/w_430,h_321,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/20200327_101154.jpg" alt="Stay at home arrangement detail" class="arr-photo" onerror="this.parentElement.style.display='none'">
+      </div>
+      <h3 class="arr-card-title">Stay at home arrangement</h3>
+      <span class="arr-card-label">HYDRATATIE-PAKKET</span>
+      <p class="arr-card-text">Reinigende &amp; hydraterende melk/gel<br>Hydraterende dag/nacht crème<br>Hydraterende handcrème</p>
+      <span class="arr-card-divider"></span>
+      <div class="arr-price-row"><span class="arr-price-old">ipv €145</span><span class="arr-price">€115</span></div>
+    </div>
+    <div class="arr-card arr-card-2">
+      <h3 class="arr-card-title">Moeder-dochter momentje</h3>
+      <span class="arr-card-label">EVEN ALLEEN MAAR AANDACHT VOOR ELKAAR</span>
+      <p class="arr-card-text">Nageltjes lakken, voetbadje, reiniging &amp; maskertje voor uw gelaat...</p>
+      <span class="arr-card-divider"></span>
+      <div class="arr-price-row"><span></span><span class="arr-price">€60</span></div>
+    </div>
+  </div>
+  <p class="arr-note">Arrangementen op afspraak &mdash; geldig voor max. 2 personen voor het moeder-dochter arrangement.</p>
+</section>
+
+<!-- CADEAUBON -->
+<section id="cadeaubon">
+  <div class="cadeaubon-inner reveal">
+    <p class="cadeaubon-eyebrow">CADEAUBONNEN</p>
+    <h2 class="cadeaubon-title">Geef het cadeau van<em>stralende huid.</em></h2>
+    <p class="cadeaubon-text">Een cadeaubon van Maété &mdash; voor elke gelegenheid het perfecte geschenk. Geldig voor alle behandelingen en arrangementen.</p>
+    <a href="mailto:sofie@schoonheidsinstituutmaete.be?subject=Cadeaubon%20Maét%C3%A9" class="btn-cadeaubon">VRAAG UW CADEAUBON AAN</a>
+    <span class="cadeaubon-phone">Of bel 03 666 67 11</span>
+  </div>
+</section>
+
+<!-- OPENINGSUREN -->
+<section id="uren">
+  <div class="uren-inner reveal">
+    <div>
+      <p class="uren-eyebrow">OPENINGSTIJDEN</p>
+      <span class="uren-rule"></span>
+      <div id="day-ma" class="hours-row"><span class="day-lbl">Maandag</span><span class="hours-val">9u &ndash; 18u</span></div>
+      <div id="day-di" class="hours-row"><span class="day-lbl">Dinsdag</span><span class="hours-val">9u &ndash; 17u</span></div>
+      <div id="day-wo" class="hours-row"><span class="day-lbl">Woensdag</span><span class="hours-val closed">Gesloten</span></div>
+      <div id="day-do" class="hours-row"><span class="day-lbl">Donderdag</span><span class="hours-val">9u &ndash; 21u</span></div>
+      <div id="day-vr" class="hours-row"><span class="day-lbl">Vrijdag</span><span class="hours-val">9u &ndash; 18u</span></div>
+      <div id="day-za" class="hours-row"><span class="day-lbl">Zaterdag</span><span class="hours-val">9u &ndash; 15u</span></div>
+      <div id="day-zo" class="hours-row"><span class="day-lbl">Zondag</span><span class="hours-val closed">Gesloten</span></div>
+    </div>
+    <div>
+      <p class="uren-statement">Alle behandelingen<br>op afspraak.</p>
+      <p class="uren-note">Na telefonische afspraak of via onze online agenda.</p>
+      <a href="https://salonkee.be/salon/schoonheidsinstituut-maete?lang=nl" target="_blank" rel="noopener" class="btn-uren">ONLINE AFSPRAAK MAKEN</a>
+      <span class="uren-phone">Of bel ons: 03 666 67 11</span>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-inner">
+    <div class="reveal">
+      <p class="contact-eyebrow">CONTACT</p>
+      <span class="contact-rule"></span>
+      <h2 class="contact-name">Schoonheidsinstituut Maété</h2>
+      <p class="contact-owner">Sofie Michielssen</p>
+      <div class="contact-info-rows">
+        <div class="contact-info-row"><span class="contact-info-label">ADRES</span><span class="contact-info-val">Kalmthoutsesteenweg 22, 2910 Essen</span></div>
+        <div class="contact-info-row"><span class="contact-info-label">TELEFOON</span><a href="tel:036666711" class="contact-info-val">03 666 67 11</a></div>
+        <div class="contact-info-row"><span class="contact-info-label">E-MAIL</span><a href="mailto:sofie@schoonheidsinstituutmaete.be" class="contact-info-val">sofie@schoonheidsinstituutmaete.be</a></div>
+      </div>
+      <div class="contact-social">
+        <a href="https://www.facebook.com/Schoonheidsinstituut-Maété-288330441193613/" target="_blank" rel="noopener">Facebook</a>
+        <span class="contact-social-sep">&middot;</span>
+        <a href="https://maps.google.com/?cid=11788687678831776503" target="_blank" rel="noopener">Google</a>
+      </div>
+      <iframe class="contact-map" src="https://maps.google.com/maps?q=Kalmthoutsesteenweg+22,2910+Essen,Belgium&output=embed" width="100%" height="220" loading="lazy" title="Locatie Maété"></iframe>
+    </div>
+    <div class="reveal">
+      <form id="contactForm" name="contact" netlify netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="contact">
+        <p style="display:none"><input name="bot-field"></p>
+        <span class="form-eyebrow">STUUR EEN BERICHT</span>
+        <div class="form-field">
+          <label class="form-label" for="f-naam">Naam</label>
+          <input type="text" id="f-naam" name="naam" placeholder="Uw naam" required class="form-input">
+        </div>
+        <div class="form-field">
+          <label class="form-label" for="f-email">E-mail</label>
+          <input type="email" id="f-email" name="email" placeholder="Uw e-mailadres" required class="form-input">
+        </div>
+        <div class="form-field">
+          <label class="form-label" for="f-bericht">Bericht</label>
+          <textarea id="f-bericht" name="bericht" placeholder="Uw bericht..." rows="3" required class="form-textarea"></textarea>
+        </div>
+        <button type="submit" class="btn-submit">VERSTUUR BERICHT</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <span class="footer-brand-name">Maété</span>
+      <span class="footer-brand-sub">Schoonheidsinstituut</span>
+    </div>
+    <p class="footer-address">Kalmthoutsesteenweg 22 &middot; 2910 Essen</p>
+    <p class="footer-copy">&copy; 2026 Schoonheidsinstituut Maété</p>
+  </div>
+</footer>
+
+<!-- MOBILE STICKY -->
+<div class="mobile-sticky">
+  <a href="tel:036666711" class="mobile-sticky-phone">03 666 67 11</a>
+  <a href="https://salonkee.be/salon/schoonheidsinstituut-maete?lang=nl" target="_blank" rel="noopener" class="mobile-sticky-appt">AFSPRAAK</a>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+
+  // 1. HAMBURGER
+  var hBtn = document.getElementById('hamburgerBtn');
+  var ovl  = document.getElementById('mobileOverlay');
+  var cls  = document.getElementById('closeOverlay');
+  hBtn.addEventListener('click', function() {
+    ovl.classList.toggle('open');
+    document.body.style.overflow = ovl.classList.contains('open') ? 'hidden' : '';
+  });
+  cls.addEventListener('click', function() { ovl.classList.remove('open'); document.body.style.overflow = ''; });
+  ovl.querySelectorAll('a').forEach(function(a) {
+    a.addEventListener('click', function() { ovl.classList.remove('open'); document.body.style.overflow = ''; });
+  });
+
+  // 2. SMOOTH SCROLL
+  document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+    a.addEventListener('click', function(e) {
+      var t = document.querySelector(a.getAttribute('href'));
+      if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth' }); }
+    });
+  });
+
+  // 3. HEADER SCROLL
+  window.addEventListener('scroll', function() {
+    document.getElementById('siteHeader').style.boxShadow =
+      window.scrollY > 60 ? '0 1px 0 var(--rule)' : 'none';
+  }, { passive: true });
+
+  // 4. HERO REVEAL
+  setTimeout(function() {
+    var hr = document.querySelector('.hero-reveal');
+    if (hr) hr.classList.add('visible');
+  }, 100);
+
+  // 5. SCROLL REVEAL
+  var ro = new IntersectionObserver(function(entries) {
+    entries.forEach(function(e) {
+      if (e.isIntersecting) { e.target.classList.add('visible'); ro.unobserve(e.target); }
+    });
+  }, { threshold: 0.08 });
+  document.querySelectorAll('.reveal').forEach(function(el) { ro.observe(el); });
+
+  // 6. TABS
+  var tabBtns   = document.querySelectorAll('.tab-btn');
+  var tabPanels = document.querySelectorAll('.tab-panel');
+  tabBtns.forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      tabBtns.forEach(function(b) { b.classList.remove('active'); b.setAttribute('aria-selected','false'); });
+      tabPanels.forEach(function(p) { p.classList.remove('active'); });
+      btn.classList.add('active'); btn.setAttribute('aria-selected','true');
+      var panel = document.getElementById('panel-' + btn.dataset.tab);
+      if (panel) panel.classList.add('active');
+    });
+  });
+
+  // 7. TODAY HIGHLIGHT
+  var dayMap = { 0:'day-zo',1:'day-ma',2:'day-di',3:'day-wo',4:'day-do',5:'day-vr',6:'day-za' };
+  var todayRow = document.getElementById(dayMap[new Date().getDay()]);
+  if (todayRow) {
+    todayRow.style.borderTop = '2px solid var(--gold)';
+    var lbl = todayRow.querySelector('.day-lbl');
+    if (lbl) { lbl.style.color = 'var(--gold)'; lbl.style.opacity = '1'; }
+  }
+
+  // 8. NEWSLETTER FORM
+  var nwForm = document.querySelector('[name="nieuwsbrief"]');
+  if (nwForm) {
+    nwForm.addEventListener('submit', function(e) {
+      e.preventDefault();
+      fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams(new FormData(nwForm)).toString()
+      }).then(function() {
+        nwForm.innerHTML = '<p style="font-family:\'DM Sans\',sans-serif;font-style:italic;font-size:.88rem;color:rgba(255,255,255,.70);line-height:1.6;">Merci! U ontvangt nieuws zodra het zover is.</p>';
+      }).catch(function() {});
+    });
+  }
+
+  // 9. CONTACT FORM
+  var cForm = document.getElementById('contactForm');
+  if (cForm) {
+    cForm.addEventListener('submit', function(e) {
+      e.preventDefault();
+      var btn = e.target.querySelector('button[type="submit"]');
+      if (btn) { btn.disabled = true; btn.textContent = 'Moment...'; }
+      fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams(new FormData(e.target)).toString()
+      }).then(function() {
+        e.target.innerHTML = '<p style="font-family:\'Cormorant Garamond\',serif;font-style:italic;text-align:center;padding:32px 0;font-size:1.05rem;line-height:1.7;color:var(--ink);">Merci! Ik neem zo snel mogelijk contact op.</p>';
+      }).catch(function() {
+        if (btn) { btn.disabled = false; btn.textContent = 'VERSTUUR BERICHT'; }
+        var err = document.createElement('p');
+        err.style.cssText = 'color:#b94a48;font-size:.82rem;margin-top:10px;font-family:\'DM Sans\',sans-serif;';
+        err.textContent = 'Er liep iets mis. Bel 03 666 67 11.';
+        e.target.appendChild(err);
+      });
+    });
+  }
+
+});
+</script>
+</body>
+</html>
